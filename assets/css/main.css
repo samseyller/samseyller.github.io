@@ -4982,3 +4982,258 @@ ul.checklist > li.checked {
 	margin-bottom: 0;
 }
 
+
+/* Graduation feature */
+
+.education-showcase .graduation-feature {
+	padding: 0;
+	text-align: left;
+	overflow: hidden;
+}
+
+.graduation-card {
+	display: grid;
+	grid-template-columns: minmax(10rem, 0.8fr) minmax(0, 2.2fr);
+	align-items: stretch;
+	min-height: 24rem;
+	background: #f8f9fb;
+}
+
+.graduation-mark {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 3rem 1.5rem;
+	color: #ffffff;
+	text-align: center;
+	background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), transparent 55%), #142b4a;
+	border-right: 0.45rem solid #d6a84b;
+}
+
+.graduation-mark::before {
+	content: '\f19d';
+	display: grid;
+	place-items: center;
+	width: 4.75rem;
+	height: 4.75rem;
+	margin-bottom: 1.25rem;
+	font-family: 'Font Awesome 5 Free';
+	font-size: 2rem;
+	font-weight: 900;
+	color: #d6a84b;
+	border: 1px solid rgba(214, 168, 75, 0.75);
+	border-radius: 50%;
+}
+
+.graduation-mark-school {
+	font-family: Georgia, serif;
+	font-size: 2rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	line-height: 1;
+}
+
+.graduation-mark-details {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.graduation-mark-name {
+	margin-top: 1.4rem;
+	font-family: Georgia, serif;
+	font-size: 1.12rem;
+	letter-spacing: 0.08em;
+	line-height: 1.2;
+}
+
+.graduation-mark-year {
+	margin-top: 0.55rem;
+	font-size: 0.7rem;
+	font-weight: 600;
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+}
+
+.graduation-mark-date {
+	margin-top: 0.35rem;
+	color: #d6a84b;
+	font-size: 0.62rem;
+	font-weight: 600;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+}
+
+.graduation-content {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 3.5rem clamp(2rem, 5vw, 5rem);
+}
+
+.graduation-content header {
+	margin: 0 0 1.25rem;
+}
+
+.graduation-content header .date {
+	margin-bottom: 1rem;
+	color: #687386;
+	font-size: 0.72rem;
+	letter-spacing: 0.28em;
+	text-transform: uppercase;
+}
+
+.graduation-content h2 {
+	margin: 0.45rem 0 0;
+	color: #142b4a;
+	font-size: clamp(1.7rem, 3vw, 2.75rem);
+	line-height: 1.15;
+}
+
+
+.education-showcase .graduation-degree {
+	margin: 0;
+	font-family: Georgia, serif;
+	font-size: 1.05rem;
+	line-height: 1.5;
+	letter-spacing: normal;
+	text-align: left;
+	word-spacing: normal;
+}
+
+.graduation-degree a {
+	border-bottom: 0;
+}
+
+.graduation-degree strong {
+	display: block;
+	color: #142b4a;
+	font-size: clamp(1.15rem, 2vw, 1.45rem);
+	font-weight: 700;
+}
+
+.graduation-degree a:hover strong {
+	color: #d6a84b;
+}
+
+.graduation-summary {
+	max-width: 44rem;
+	margin: 1.5rem 0 0;
+	color: #596273;
+	font-size: 0.95rem;
+	line-height: 1.8;
+}
+
+.graduation-credentials {
+	padding: 2.5rem clamp(2rem, 5vw, 5rem) 3rem;
+	background: #ffffff;
+	border-top: 1px solid #e2e5e9;
+}
+
+.graduation-credentials h3 {
+	margin: 0 0 1.25rem;
+	color: #142b4a;
+	font-size: 0.8rem;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+}
+
+.graduation-credentials ul {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.75rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.graduation-credentials li {
+	position: relative;
+	margin: 0;
+	padding: 0.9rem 1rem 0.9rem 2.75rem;
+	color: #3d4654;
+	font-size: 0.78rem;
+	line-height: 1.45;
+	background: #f8f9fb;
+	border-left: 2px solid #d6a84b;
+}
+
+.graduation-credentials li::before {
+	content: '\2713';
+	position: absolute;
+	left: 1rem;
+	top: 0.85rem;
+	color: #52703e;
+	font-weight: 700;
+}
+
+.graduation-credentials li span {
+	display: block;
+	color: #142b4a;
+	font-size: 0.64rem;
+	font-weight: 700;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+.graduation-credentials li em {
+	display: inline-block;
+	margin-left: 0.35rem;
+	color: #687386;
+	font-size: 0.68rem;
+	white-space: nowrap;
+}
+
+@media screen and (max-width: 736px) {
+	.graduation-card {
+		grid-template-columns: 1fr;
+	}
+
+	.graduation-mark {
+		flex-direction: row;
+		gap: 1rem;
+		padding: 1.5rem;
+		border-right: 0;
+		border-bottom: 0.35rem solid #d6a84b;
+	}
+
+	.graduation-mark::before {
+		width: 3.25rem;
+		height: 3.25rem;
+		margin: 0;
+		font-size: 1.35rem;
+	}
+
+	.graduation-mark-school {
+		font-size: 1.5rem;
+	}
+
+	.graduation-mark-details {
+		align-items: flex-start;
+		padding-left: 1rem;
+		border-left: 1px solid rgba(255, 255, 255, 0.35);
+	}
+
+	.graduation-mark-name,
+	.graduation-mark-year,
+	.graduation-mark-date {
+		margin: 0;
+	}
+
+	.graduation-mark-name {
+		font-size: 1.02rem;
+	}
+
+	.graduation-content {
+		padding: 2.5rem 1.5rem;
+	}
+
+	.graduation-credentials {
+		padding: 2rem 1.5rem 2.5rem;
+	}
+
+	.graduation-credentials ul {
+		grid-template-columns: 1fr;
+	}
+}
